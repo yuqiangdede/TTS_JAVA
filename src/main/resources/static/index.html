@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTS Java Demo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="page">
+    <section class="panel hero">
+        <div class="eyebrow">sherpa-onnx / CPU / Java 11</div>
+        <h1>中文多音色离线 TTS 服务</h1>
+        <p>当前固定使用 <code>sherpa-onnx-vits-zh-ll</code>，页面只保留音色选择、语速控制和短文本合成。</p>
+    </section>
+
+    <section class="panel controls">
+        <label class="field">
+            <span>文本</span>
+            <textarea id="text" rows="6">某些记录会因为缺一张迁移页而被挂起几天。那时候他常常会点开很多二级页面，对着屏幕和纸页一项一项比。</textarea>
+        </label>
+
+        <div class="grid compact">
+            <label class="field">
+                <span>音色</span>
+                <select id="voice"></select>
+            </label>
+            <label class="field">
+                <span>速度</span>
+                <input id="speed" type="number" min="0.5" max="2.0" step="0.05" value="1.0">
+            </label>
+        </div>
+
+        <div class="actions">
+            <button id="synthesize">合成语音</button>
+            <button id="refresh" class="secondary">刷新音色</button>
+        </div>
+        <pre id="status" class="status">正在加载...</pre>
+    </section>
+
+    <section class="panel result">
+        <h2>试听</h2>
+        <audio id="audio" controls></audio>
+    </section>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
+

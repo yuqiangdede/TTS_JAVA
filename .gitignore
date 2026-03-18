@@ -1,0 +1,6 @@
+target/
+resource/
+tts-java-bundle/
+.codex-tmp/
+.idea/
+*.log
