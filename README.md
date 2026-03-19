@@ -37,6 +37,10 @@
 mvn clean package -DskipTests
 ```
 
+```powershell
+mvn spring-boot:run
+```
+
 项目已通过 `.mvn/maven.config` 将本地 Maven 仓库固定到 `E:\Cache\repository`。
 
 ## 默认地址
